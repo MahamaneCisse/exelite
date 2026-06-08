@@ -24,6 +24,10 @@ const PARTNERS = [
   { name: "Kaziko", src: "/logo/kaziko.png" },
   { name: "UBA", src: "/logo/uba.png" },
   { name: "yeleen Ma", src: "/logo/yeleen_ma.png" },
+  {name: "ICRED", src: "/logo/icred.jpeg"},
+  {name: "igs", src: "/logo/igs.jpeg"},
+  {name: "kalaman", src: "/logo/kalaman.jpeg"},
+  {name: "Mister Kebab", src: "/logo/mister_kebab.jpeg"},
 ];
 
 const PROJECTS = [
